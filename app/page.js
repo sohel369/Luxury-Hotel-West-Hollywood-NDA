@@ -117,8 +117,8 @@ export default function Home() {
 
                             {/* Floating Badge */}
                             <div className="absolute -bottom-6 -left-6 bg-luxury-black text-white p-6 rounded-2xl shadow-2xl hidden md:block">
-                                <p className="text-3xl font-serif mb-1">Since</p>
-                                <p className="text-4xl font-serif italic">1962</p>
+                                <p className="text-3xl font-serif mb-1 text-luxury-warmGrey">Since</p>
+                                <p className="text-4xl font-serif italic text-luxury-champagne">1962</p>
                             </div>
                         </motion.div>
 
